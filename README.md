@@ -22,7 +22,7 @@ Each lecture has its own folder with the Blender files you create in the video, 
 | 8 | Asset Libraries & Geometry Nodes Scattering | Planned | [week08](week08/) |
 | 9 | Procedural Modeling & Audio-Reactive Geometry Nodes | Planned | Planned |
 | 10 | Robot Rigging, Weights & Constraints | Planned | [week10](week10/) |
-| 11 | Keyframes, Graph Editor & a 10-Second Animation | Planned | Planned |
+| 11 | Keyframes, Graph Editor & a 10-Second Animation | Planned | [week11](week11/) |
 | 12 | Cloth Simulation, Caching & Node-Based Physics | Planned | Planned |
 | 13 | Compositing, Render Passes & Grease Pencil | Planned | Planned |
 | 14 | Video Editing, Export, Packaging & Python Basics | Planned | Planned |
