@@ -1,6 +1,6 @@
 # Blender Full Tutorial Lecture 2026-2027
 
-Project files for the **Blender Full Course** by [SECourses](https://www.youtube.com/@SECourses): 14 lectures that take you from your first Blender launch to a finished, animated short. Every lecture builds on the same project, the **Lumen Field Station**, a small stylized signal outpost with a platform, a beacon and a courier robot.
+Project files for the **Blender Full Course** by [SECourses](https://www.youtube.com/@SECourses): 14 lectures that take you from your first Blender launch to a finished, animated short. The continuing example is the **Lumen Field Station**, a small stylized signal outpost with a platform, a beacon and a courier robot.
 
 Each lecture has its own folder with the Blender files you create in the video, catch-up checkpoints for the building steps, and the rendered images.
 
@@ -17,15 +17,17 @@ Each lecture has its own folder with the Blender files you create in the video, 
 | 3 | Modifiers, Booleans, Curves, Text & Modular Modeling | [Watch](https://www.youtube.com/watch?v=0B55Vf_1PEw) | [week03](week03/) |
 | 4 | Sculpting, Organic Form & Retopology | [Watch](https://www.youtube.com/watch?v=pq-NTYii6w8) | [week04](week04/) |
 | 5 | Materials, Procedural Shaders & Surface Behavior | [Watch](https://www.youtube.com/watch?v=yW_8-3yHAjU) | [week05](week05/) |
-| 6 | UV Unwrapping, Texture Painting & Normal Baking | [Watch](https://www.youtube.com/watch?v=SHUYYPLoz8M) | [week06](week06/) |
-| 7 | Cameras, Lighting, EEVEE, Cycles & Performance | [Watch](https://www.youtube.com/watch?v=03T-CArVSW4) | [week07](week07/) |
-| 8 | Asset Libraries & Geometry Nodes Scattering | Planned | [week08](week08/) |
+| 6 | UVs, Texture Painting, Baking, Texture Sets & UDIMs | [Watch](https://www.youtube.com/watch?v=SHUYYPLoz8M) | [week06](week06/) |
+| 7 | Cameras, Lighting, Volumes, EEVEE & Cycles | [Watch](https://www.youtube.com/watch?v=03T-CArVSW4) | [week07](week07/) |
+| 8 | Assets, Geometry Nodes Scattering & Hair Curves | Planned | [week08](week08/) |
 | 9 | Procedural Curves, Repeat Zones & Audio-Reactive Nodes | Planned | [week09](week09/) |
-| 10 | Robot Rigging, Weights & Constraints | Planned | [week10](week10/) |
-| 11 | Keyframes, Graph Editor & a 10-Second Animation | Planned | [week11](week11/) |
-| 12 | Cloth Simulation, Caching & Node-Based Physics | Planned | Planned |
-| 13 | Compositing, Render Passes & Grease Pencil | Planned | Planned |
-| 14 | Video Editing, Export, Packaging & Python Basics | Planned | Planned |
+| 10 | Rigging, Weights, IK, Drivers & Shape Keys | Planned | [week10](week10/) |
+| 11 | Animation, Graph Editor, NLA & Seamless Loops | Planned | [week11](week11/) |
+| 12 | Cloth, Rigid Bodies, Fluids & Stateful Nodes | Planned | Planned |
+| 13 | View Layers, Compositing, Grease Pencil & Motion Tracking | Planned | Planned |
+| 14 | Video Editing, Export, Portable Files & Python | Planned | Planned |
+
+The course is for anyone learning Blender. Watch or follow along at your own pace; there are no assigned projects or submissions. Lecture lengths are flexible, and any estimates may be longer or shorter. Small separate studies broaden the station example to other Blender workflows.
 
 New lectures are added to the playlist and to this table as they are released.
 
