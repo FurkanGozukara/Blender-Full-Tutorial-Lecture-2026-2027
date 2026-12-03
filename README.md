@@ -20,7 +20,7 @@ Each lecture has its own folder with the Blender files you create in the video, 
 | 6 | UV Unwrapping, Texture Painting & Normal Baking | [Watch](https://www.youtube.com/watch?v=SHUYYPLoz8M) | [week06](week06/) |
 | 7 | Cameras, Lighting, EEVEE, Cycles & Performance | [Watch](https://www.youtube.com/watch?v=03T-CArVSW4) | [week07](week07/) |
 | 8 | Asset Libraries & Geometry Nodes Scattering | Planned | [week08](week08/) |
-| 9 | Procedural Modeling & Audio-Reactive Geometry Nodes | Planned | Planned |
+| 9 | Procedural Curves, Repeat Zones & Audio-Reactive Nodes | Planned | [week09](week09/) |
 | 10 | Robot Rigging, Weights & Constraints | Planned | [week10](week10/) |
 | 11 | Keyframes, Graph Editor & a 10-Second Animation | Planned | [week11](week11/) |
 | 12 | Cloth Simulation, Caching & Node-Based Physics | Planned | Planned |
