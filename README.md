@@ -1,5 +1,7 @@
 # Blender Full Tutorial Lecture 2026-2027
 
+**Full course page with every lecture, chapter notes and transcripts:** [Blender Full Course: 3D Modeling, Materials, Rendering & Animation (14 Lectures)](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
+
 Project files for the **Blender Full Course** by [SECourses](https://www.youtube.com/@SECourses): 14 lectures that take you from your first Blender launch to a finished, animated short. The continuing example is the **Lumen Field Station**, a small stylized signal outpost with a platform, a beacon and a courier robot.
 
 Each lecture has its own folder with the Blender files you create in the video, catch-up checkpoints for the building steps, and the rendered images.
