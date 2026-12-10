@@ -25,7 +25,7 @@ Each lecture has its own folder with the Blender files you create in the video, 
 | 9 | Procedural Curves, Repeat Zones & Audio-Reactive Nodes | Planned | [week09](week09/) |
 | 10 | Rigging, Weights, IK, Drivers & Shape Keys | Planned | [week10](week10/) |
 | 11 | Animation, Graph Editor, NLA & Seamless Loops | Planned | [week11](week11/) |
-| 12 | Cloth, Rigid Bodies, Fluids & Stateful Nodes | Planned | Planned |
+| 12 | Cloth, Rigid Bodies, Fluids & Stateful Nodes | Planned | [week12](week12/) |
 | 13 | View Layers, Compositing, Grease Pencil & Motion Tracking | Planned | Planned |
 | 14 | Video Editing, Export, Portable Files & Python | Planned | Planned |
 

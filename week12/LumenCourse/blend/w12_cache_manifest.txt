@@ -1,0 +1,25 @@
+LUMEN FIELD STATION - WEEK 12 CACHE MANIFEST
+
+Station banner (the production route)
+File: w12_station_v002.blend (saved from w12_station_stable_v001.blend)
+System: established Cloth (Physics properties), Blender 5.2.2 LTS
+Frames: cache -23 to 240 (pre-roll from -23); scene 1 to 240 at 24 fps
+Topology and source: GEO_Banner, 12 x 8 grid, 117 vertices, 0.5 x 0.3 m, from w12_banner_prephysics.blend
+Settings: Quality 5, Air Viscosity 1, Pin Group pin; stack Cloth, Subdivision (levels 2), Solidify (0.004 m)
+Wind: FLD_Wind, Strength 150 at frame 1, 700 at 25, 150 at 49, made cyclic (repeats every 48 frames); Rotation 0, 90, 30 degrees
+Cache: baked inside the .blend (Disk Cache off): 262 frames in memory, about 1.1 MiB
+Verified after reopening: yes, the same 262 frames (1.1 MiB) read back from the saved file
+Render: a render reads these baked frames; it does not simulate again
+Dependencies: FLD_Wind, GEO_RoofPost_R Collision (Thickness Outer 0.02 m), vertex group pin
+Limits: a change to the wind, the post's collision, the pin group, the grid or a Cloth setting needs a new bake: Delete Bake, then Bake
+Fallback: a hand-animated banner, or the no-physics file w11_station_v002.blend
+
+Study files (separate from the station; the station needs none of them)
+w12_rigid_study.blend: Rigid Body World, frames 1 to 120, baked inside the .blend (Scene properties, Rigid Body World, Cache)
+w12_cache_test.blend: the cache test copy, Disk Cache in //blendcache_w12_cache_test (240 frames); keep the folder beside the file under the same name
+w12_simzone_study.blend: Simulation Zone bake, packed into the .blend (the Geometry Nodes modifier's Bake panel)
+w12_smoke_study.blend: Mantaflow gas, Modular cache in //cache_smoke, frames 1 to 120
+w12_liquid_study.blend: Mantaflow liquid, Modular cache with Resumable in //cache_liquid (data and mesh folders), frames 1 to 120, Upres Factor 3
+w12_nodephysics_lab.blend: experimental Cloth Dynamics and Hair Dynamics (Geometry Nodes modifiers)
+
+To regenerate a cache: open its file, Delete Bake, then Bake. For a fluid domain: Free Data and Bake Data, then Bake Mesh for the liquid surface. A cache is an output of its setup; the setup in each file stays the source.
