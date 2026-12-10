@@ -29,6 +29,7 @@ The files were made with Blender 5.2.2 LTS; open them with Blender 5.2 or newer.
 | [`checkpoints/`](checkpoints/) | Twelve catch-up scenes after the building steps (see below) | |
 | [`extras/w11_station_v002.blend`](extras/w11_station_v002.blend) | The station the lecture starts from: the final file of Lecture 11, unchanged, the no-physics checkpoint | 1:50 |
 | [`extras/w12_rigid_start.blend`](extras/w12_rigid_start.blend), [`w12_simzone_start.blend`](extras/w12_simzone_start.blend), [`w12_smoke_start.blend`](extras/w12_smoke_start.blend), [`w12_liquid_start.blend`](extras/w12_liquid_start.blend), [`w12_lab_start.blend`](extras/w12_lab_start.blend) | The supplied study start files, each opened and saved at once under the study's own name; the `READ_ME` text in each lists what it holds | 15:27, 28:13, 34:07, 39:48, 47:28 |
+| [`extras/create_week12_studies.py`](extras/create_week12_studies.py) | Optional script that recreates the five study start files in `extras` from `w11_station_v002.blend`; it is not needed to use the supplied files | |
 
 ### Simulation caches
 
