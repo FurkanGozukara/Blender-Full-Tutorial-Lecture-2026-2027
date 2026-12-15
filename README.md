@@ -26,7 +26,7 @@ Each lecture has its own folder with the Blender files you create in the video, 
 | 10 | Rigging, Weights, IK, Drivers & Shape Keys | Planned | [week10](week10/) |
 | 11 | Animation, Graph Editor, NLA & Seamless Loops | Planned | [week11](week11/) |
 | 12 | Cloth, Rigid Bodies, Fluids & Stateful Nodes | Planned | [week12](week12/) |
-| 13 | View Layers, Compositing, Grease Pencil & Motion Tracking | Planned | Planned |
+| 13 | View Layers, Compositing, Grease Pencil & Motion Tracking | Planned | [week13](week13/) |
 | 14 | Video Editing, Export, Portable Files & Python | Planned | Planned |
 
 The course is for anyone learning Blender. Watch or follow along at your own pace; there are no assigned projects or submissions. Lecture lengths are flexible, and any estimates may be longer or shorter. Small separate studies broaden the station example to other Blender workflows.
