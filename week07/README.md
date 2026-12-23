@@ -4,7 +4,9 @@ Turn the textured Lumen Field Station into a directed image of a courier arrivin
 
 [![Watch Lecture 7 on YouTube](https://img.youtube.com/vi/03T-CArVSW4/maxresdefault.jpg)](https://www.youtube.com/watch?v=03T-CArVSW4)
 
-**Watch on YouTube:** [Blender Volumetric Lighting: Haze, Light Beams and Depth of Field Explained | Lecture 7](https://www.youtube.com/watch?v=03T-CArVSW4) (1:12:34) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+**Watch on YouTube:** [Atmosphere in Blender: Add Haze and a Light Beam While Keeping Your Subject Clear | Lecture 7](https://www.youtube.com/watch?v=03T-CArVSW4) (1:12:34) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+
+**Lecture page with notes, chapters and transcript:** [Atmosphere in Blender: Add Haze and a Light Beam While Keeping Your Subject Clear](https://furkangozukara.com/videos/blender-volumetric-lighting-haze-light-beams-and-depth-of-field/) · [the full course page](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
 
 Every time in this README opens the video at that moment.
 

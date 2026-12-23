@@ -4,7 +4,9 @@ Continue the Lumen Field Station with sculpted terrain and a rock pair. Compare 
 
 [![Watch Lecture 4 on YouTube](https://img.youtube.com/vi/pq-NTYii6w8/maxresdefault.jpg)](https://www.youtube.com/watch?v=pq-NTYii6w8)
 
-**Watch on YouTube:** [Blender Full Course - Lecture 4: Sculpt Terrain, Rocks and Organic Forms](https://www.youtube.com/watch?v=pq-NTYii6w8) (1:10:45) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+**Watch on YouTube:** [Sculpt a Whole Scene in Blender: Terrain, Rocks, Head and Eyelid in One Lecture | Lecture 4](https://www.youtube.com/watch?v=pq-NTYii6w8) (1:10:45) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+
+**Lecture page with notes, chapters and transcript:** [Sculpt a Whole Scene in Blender: Terrain, Rocks, Head and Eyelid in One Lecture](https://furkangozukara.com/videos/blender-full-course-lecture-4-sculpt-terrain-rocks-and-organic-forms/) · [the full course page](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
 
 Every time in this README opens the video at that moment.
 

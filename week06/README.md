@@ -4,7 +4,9 @@ Give the Lumen Field Station housing an authored label and its rock a baked text
 
 [![Watch Lecture 6 on YouTube](https://img.youtube.com/vi/SHUYYPLoz8M/maxresdefault.jpg)](https://www.youtube.com/watch?v=SHUYYPLoz8M)
 
-**Watch on YouTube:** [Blender UV Unwrapping Explained: Seams, Islands and Clean Layouts | Lecture 6](https://www.youtube.com/watch?v=SHUYYPLoz8M) (1:02:39) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+**Watch on YouTube:** [Unwrap, Paint and Bake in Blender: The Complete UV Texturing Workflow | Lecture 6](https://www.youtube.com/watch?v=SHUYYPLoz8M) (1:02:39) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+
+**Lecture page with notes, chapters and transcript:** [Unwrap, Paint and Bake in Blender: The Complete UV Texturing Workflow](https://furkangozukara.com/videos/blender-uv-unwrapping-explained-seams-islands-and-clean-layouts/) · [the full course page](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
 
 Every time in this README opens the video at that moment.
 

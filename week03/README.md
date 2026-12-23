@@ -4,7 +4,9 @@ Continue the Lumen Field Station from Lecture 2 and build geometry that remains 
 
 [![Watch Lecture 3 on YouTube](https://img.youtube.com/vi/0B55Vf_1PEw/maxresdefault.jpg)](https://www.youtube.com/watch?v=0B55Vf_1PEw)
 
-**Watch on YouTube:** [Blender Full Course 3: Build a Courier with Separate Parts and Useful Pivots](https://www.youtube.com/watch?v=0B55Vf_1PEw) (1:29:33) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+**Watch on YouTube:** [Blender Full Course: Editable Modeling with Modifiers, Curves, Text and Booleans | Lecture 3](https://www.youtube.com/watch?v=0B55Vf_1PEw) (1:29:33) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+
+**Lecture page with notes, chapters and transcript:** [Blender Full Course: Editable Modeling with Modifiers, Curves, Text and Booleans](https://furkangozukara.com/videos/blender-full-course-3-build-a-courier-with-separate-parts-and-useful/) · [the full course page](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
 
 Every time in this README opens the video at that moment.
 

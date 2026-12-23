@@ -4,7 +4,9 @@ Build the Lumen Field Station’s material palette and test paint, rubber, metal
 
 [![Watch Lecture 5 on YouTube](https://img.youtube.com/vi/yW_8-3yHAjU/maxresdefault.jpg)](https://www.youtube.com/watch?v=yW_8-3yHAjU)
 
-**Watch on YouTube:** [Build Better Blender Shaders: Nodes, Mapping and Reusable Material Groups | Lecture 5](https://www.youtube.com/watch?v=yW_8-3yHAjU) (1:12:51) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+**Watch on YouTube:** [Design a Blender Material Palette: Paint, Rubber, Metal and Stone Families | Lecture 5](https://www.youtube.com/watch?v=yW_8-3yHAjU) (1:12:51) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+
+**Lecture page with notes, chapters and transcript:** [Design a Blender Material Palette: Paint, Rubber, Metal and Stone Families](https://furkangozukara.com/videos/build-better-blender-shaders-nodes-mapping-and-reusable-material/) · [the full course page](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
 
 Every time in this README opens the video at that moment.
 

@@ -4,7 +4,9 @@ Refine the Lumen Field Station from Lecture 1: recess the platform, shape the co
 
 [![Watch Lecture 2 on YouTube](https://img.youtube.com/vi/Qr9B8rCGDHU/maxresdefault.jpg)](https://www.youtube.com/watch?v=Qr9B8rCGDHU)
 
-**Watch on YouTube:** [Build the Lumen Field Station - Blender Mesh Modeling Tutorial](https://www.youtube.com/watch?v=Qr9B8rCGDHU) (58:25) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+**Watch on YouTube:** [4 Geometry Checks Every Blender Beginner Should Run Before Adding Detail | Lecture 2](https://www.youtube.com/watch?v=Qr9B8rCGDHU) (58:25) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
+
+**Lecture page with notes, chapters and transcript:** [4 Geometry Checks Every Blender Beginner Should Run Before Adding Detail](https://furkangozukara.com/videos/build-the-lumen-field-station-blender-mesh-modeling-tutorial/) · [the full course page](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
 
 Every time in this README opens the video at that moment.
 

@@ -12,26 +12,26 @@ Each lecture has its own folder with the Blender files you create in the video, 
 
 ## Lectures
 
-| Lecture | Topic | Video | Files |
-|---|---|---|---|
-| 1 | Installation, Navigation & Your First 3D Scene | [Watch](https://www.youtube.com/watch?v=Sk-4ol8IvQc) | [week01](week01/) |
-| 2 | Mesh Modeling, Topology, Extrude, Inset & Bevel | [Watch](https://www.youtube.com/watch?v=Qr9B8rCGDHU) | [week02](week02/) |
-| 3 | Modifiers, Booleans, Curves, Text & Modular Modeling | [Watch](https://www.youtube.com/watch?v=0B55Vf_1PEw) | [week03](week03/) |
-| 4 | Sculpting, Organic Form & Retopology | [Watch](https://www.youtube.com/watch?v=pq-NTYii6w8) | [week04](week04/) |
-| 5 | Materials, Procedural Shaders & Surface Behavior | [Watch](https://www.youtube.com/watch?v=yW_8-3yHAjU) | [week05](week05/) |
-| 6 | UVs, Texture Painting, Baking, Texture Sets & UDIMs | [Watch](https://www.youtube.com/watch?v=SHUYYPLoz8M) | [week06](week06/) |
-| 7 | Cameras, Lighting, Volumes, EEVEE & Cycles | [Watch](https://www.youtube.com/watch?v=03T-CArVSW4) | [week07](week07/) |
-| 8 | Assets, Geometry Nodes Scattering & Hair Curves | Planned | [week08](week08/) |
-| 9 | Procedural Curves, Repeat Zones & Audio-Reactive Nodes | Planned | [week09](week09/) |
-| 10 | Rigging, Weights, IK, Drivers & Shape Keys | Planned | [week10](week10/) |
-| 11 | Animation, Graph Editor, NLA & Seamless Loops | Planned | [week11](week11/) |
-| 12 | Cloth, Rigid Bodies, Fluids & Stateful Nodes | Planned | [week12](week12/) |
-| 13 | View Layers, Compositing, Grease Pencil & Motion Tracking | Planned | [week13](week13/) |
-| 14 | Video Editing, Export, Portable Files & Python | Planned | [week14](week14/) |
+| Lecture | Topic | Video | Lecture page | Files |
+|---|---|---|---|---|
+| 1 | Installation, Navigation & Your First 3D Scene | [Watch](https://www.youtube.com/watch?v=Sk-4ol8IvQc) (48:07) | [Notes and transcript](https://furkangozukara.com/videos/blender-full-course-lecture-1-beginner-tutorial-for-modeling/) | [week01](week01/) |
+| 2 | Mesh Modeling, Topology, Extrude, Inset & Bevel | [Watch](https://www.youtube.com/watch?v=Qr9B8rCGDHU) (58:25) | [Notes and transcript](https://furkangozukara.com/videos/build-the-lumen-field-station-blender-mesh-modeling-tutorial/) | [week02](week02/) |
+| 3 | Modifiers, Booleans, Curves, Text & Modular Modeling | [Watch](https://www.youtube.com/watch?v=0B55Vf_1PEw) (1:29:33) | [Notes and transcript](https://furkangozukara.com/videos/blender-full-course-3-build-a-courier-with-separate-parts-and-useful/) | [week03](week03/) |
+| 4 | Sculpting, Organic Form & Retopology | [Watch](https://www.youtube.com/watch?v=pq-NTYii6w8) (1:10:45) | [Notes and transcript](https://furkangozukara.com/videos/blender-full-course-lecture-4-sculpt-terrain-rocks-and-organic-forms/) | [week04](week04/) |
+| 5 | Materials, Procedural Shaders & Surface Behavior | [Watch](https://www.youtube.com/watch?v=yW_8-3yHAjU) (1:12:51) | [Notes and transcript](https://furkangozukara.com/videos/build-better-blender-shaders-nodes-mapping-and-reusable-material/) | [week05](week05/) |
+| 6 | UVs, Texture Painting, Baking, Texture Sets & UDIMs | [Watch](https://www.youtube.com/watch?v=SHUYYPLoz8M) (1:02:39) | [Notes and transcript](https://furkangozukara.com/videos/blender-uv-unwrapping-explained-seams-islands-and-clean-layouts/) | [week06](week06/) |
+| 7 | Cameras, Lighting, Volumes, EEVEE & Cycles | [Watch](https://www.youtube.com/watch?v=03T-CArVSW4) (1:12:34) | [Notes and transcript](https://furkangozukara.com/videos/blender-volumetric-lighting-haze-light-beams-and-depth-of-field/) | [week07](week07/) |
+| 8 | Assets, Geometry Nodes Scattering & Hair Curves | [Watch](https://www.youtube.com/watch?v=OnPH84B2ePo) (1:02:30) | [Notes and transcript](https://furkangozukara.com/videos/blender-hair-curves-for-grass-groom-one-tuft-and-scatter-it-with/) | [week08](week08/) |
+| 9 | Procedural Curves, Repeat Zones & Audio-Reactive Nodes | [Watch](https://www.youtube.com/watch?v=u-pAhKMHMgY) (1:04:02) | [Notes and transcript](https://furkangozukara.com/videos/make-blender-geometry-nodes-react-to-sound-an-audio-reactive-bar/) | [week09](week09/) |
+| 10 | Rigging, Weights, IK, Drivers & Shape Keys | [Watch](https://www.youtube.com/watch?v=-1j6Az8skZA) (43:51) | [Notes and transcript](https://furkangozukara.com/videos/simple-rigging-in-blender-5-2-turn-a-robot-into-a-posable-character/) | [week10](week10/) |
+| 11 | Animation, Graph Editor, NLA & Seamless Loops | [Watch](https://www.youtube.com/watch?v=SvWuy1G1acY) (1:13:49) | [Notes and transcript](https://furkangozukara.com/videos/animate-a-camera-in-blender-a-slow-orbit-and-a-quick-playblast/) | [week11](week11/) |
+| 12 | Cloth, Rigid Bodies, Fluids & Stateful Nodes | [Watch](https://www.youtube.com/watch?v=bKUquKLbfOk) (1:00:36) | [Notes and transcript](https://furkangozukara.com/videos/blender-physics-lecture-cloth-rigid-body-smoke-liquid-nodes-lecture-12/) | [week12](week12/) |
+| 13 | View Layers, Compositing, Grease Pencil & Motion Tracking | [Watch](https://www.youtube.com/watch?v=WQFelKP7eao) (1:29:19) | [Notes and transcript](https://furkangozukara.com/videos/cryptomatte-in-blender-pick-one-object-and-grade-only-it-lecture-13/) | [week13](week13/) |
+| 14 | Video Editing, Export, Portable Files & Python | [Watch](https://www.youtube.com/watch?v=9GZ1vax71VY) (1:11:16) |  | [week14](week14/) |
 
 The course is for anyone learning Blender. Watch or follow along at your own pace; there are no assigned projects or submissions. Lecture lengths are flexible, and any estimates may be longer or shorter. Small separate studies broaden the station example to other Blender workflows.
 
-New lectures are added to the playlist and to this table as they are released.
+All 14 lectures are published, and the project files of every lecture are in this repository.
 
 ## How to use the files
 
