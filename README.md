@@ -27,7 +27,7 @@ Each lecture has its own folder with the Blender files you create in the video, 
 | 11 | Animation, Graph Editor, NLA & Seamless Loops | [Watch](https://www.youtube.com/watch?v=SvWuy1G1acY) (1:13:49) | [Notes and transcript](https://furkangozukara.com/videos/animate-a-camera-in-blender-a-slow-orbit-and-a-quick-playblast/) | [week11](week11/) |
 | 12 | Cloth, Rigid Bodies, Fluids & Stateful Nodes | [Watch](https://www.youtube.com/watch?v=bKUquKLbfOk) (1:00:36) | [Notes and transcript](https://furkangozukara.com/videos/blender-physics-lecture-cloth-rigid-body-smoke-liquid-nodes-lecture-12/) | [week12](week12/) |
 | 13 | View Layers, Compositing, Grease Pencil & Motion Tracking | [Watch](https://www.youtube.com/watch?v=WQFelKP7eao) (1:29:19) | [Notes and transcript](https://furkangozukara.com/videos/cryptomatte-in-blender-pick-one-object-and-grade-only-it-lecture-13/) | [week13](week13/) |
-| 14 | Video Editing, Export, Portable Files & Python | [Watch](https://www.youtube.com/watch?v=9GZ1vax71VY) (1:11:16) |  | [week14](week14/) |
+| 14 | Video Editing, Export, Portable Files & Python | [Watch](https://www.youtube.com/watch?v=9GZ1vax71VY) (1:11:16) | [Notes and transcript](https://furkangozukara.com/videos/turn-a-blender-animation-into-a-movie-audio-credits-and-fades-in-one/) | [week14](week14/) |
 
 The course is for anyone learning Blender. Watch or follow along at your own pace; there are no assigned projects or submissions. Lecture lengths are flexible, and any estimates may be longer or shorter. Small separate studies broaden the station example to other Blender workflows.
 
@@ -52,6 +52,14 @@ The files keep the window layout of the video. To keep your own layout, open the
 - The course playlist on YouTube: https://www.youtube.com/playlist?list=PLYUs-JVhJLWg
 - Official Blender download: https://www.blender.org/download/
 - Blender manual: https://docs.blender.org/manual/en/latest/
+- Dr. Furkan Gözükara, tutorials, apps, courses and research: https://furkangozukara.com/
 - SECourses on YouTube: https://www.youtube.com/@SECourses
 - SECourses Patreon: https://www.patreon.com/SECourses
 - SECourses Discord: https://discord.com/invite/software-engineering-courses-secourses-772774097734074388
+
+<!-- other-courses:start -->
+## More full courses
+
+- **Generative AI Full Course with ComfyUI**: [files on GitHub](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall) · [course page with written notes](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/) · [YouTube playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)
+- **Software Engineering Full Course (slides in English and Turkish)**: [files on GitHub](https://github.com/FurkanGozukara/Software-Engineering-Full-Lecture-2026-2027-Fall) · [course page with written notes](https://furkangozukara.com/playlists/software-engineering-full-course-requirements-design-testing-delivery/) · [YouTube playlist](https://www.youtube.com/playlist?list=PLS3U3BEQ-9C0)
+<!-- other-courses:end -->

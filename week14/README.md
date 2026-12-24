@@ -8,6 +8,8 @@ Deliver the finished Lumen Field Station short as a checked, portable package. I
 
 **Watch on YouTube:** [Turn a Blender Animation Into a Movie: Audio, Credits and Fades in One MP4 | Lecture 14](https://www.youtube.com/watch?v=9GZ1vax71VY) (1:11:16) · [the full course playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg) · [course overview and all 14 lectures](../README.md)
 
+**Lecture page with notes, chapters and transcript:** [Turn a Blender Animation Into a Movie: Audio, Credits and Fades in One MP4](https://furkangozukara.com/videos/turn-a-blender-animation-into-a-movie-audio-credits-and-fades-in-one/) · [the full course page](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
+
 Every time in this README opens the video at that moment.
 
 ## Files
